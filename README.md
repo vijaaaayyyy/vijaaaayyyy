@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="banner.png" alt="Vijay — Build. Learn. Explore." width="100%" />
+  <img src="landscape.webp" alt="Green grass landscape with small flowers" width="100%" />
 </p>
+
+<h1 align="center">Vijay Peddinti (VJ)</h1>
 
 <p align="center">
   <strong>Computer Science Student · Software Development · Quantum Computing</strong>
