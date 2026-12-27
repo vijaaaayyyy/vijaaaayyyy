@@ -1,37 +1,29 @@
-<a href="https://vjstory77.vercel.app">
-  <img src="profile-header.svg" width="100%" alt="Vijay Peddinti — Software engineering · CSE undergraduate. Building software. Exploring quantum." />
-</a>
+<img src="https://raw.githubusercontent.com/vijaaaayyyy/vijaaaayyyy/5a511d641dbba68ad90c5414f8bfce47223d9fe5/profile-header.svg" width="100%" alt="Vijay Peddinti — Software engineering, learning quantum computing." />
 
-I'm a second-year **CSE undergraduate at Amity University Bengaluru** (CGPA: 8.71). I build web projects, practice algorithms in C++, and explore the software side of quantum computing.
+I'm a second-year B.Tech CSE student at **Amity University Bengaluru** (CGPA 8.71). I build interactive web projects, practice DSA in C++ daily, and want to work on software for quantum computing and post-quantum cryptography.
+
+I'm looking for software engineering and research internships.
 
 [Portfolio](https://vjstory77.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vijay-teja-172688381) · [Email](mailto:vijay.peddenti434@gmail.com)
 
-## Selected work
+### Projects
 
-**[VJ Story](https://vjstory77.vercel.app)** — An interactive 3D book portfolio and chat experience, personalized from Qbject's open-source book.
+**[VJ Story](https://github.com/vijaaaayyyy/vjstory77)** — My personal portfolio presented as an interactive 3D book, with a chat interface. Built using TypeScript, Three.js and Vite, with the book adapted from Qbject's open-source project. [Visit site](https://vjstory77.vercel.app)
 
-`TypeScript` `Three.js` `Vite` · [Source code](https://github.com/vijaaaayyyy/vjstory77)
+**[Turf DRS](https://stack2set.me)** — A decision review tool for local cricket.
 
-**[Turf DRS](https://stack2set.me)** — A decision review tool built for local cricket.
+### Currently learning
 
-## Tools & technologies
+I'm working through linear algebra, NumPy and Qiskit. My first Qiskit circuit used a Hadamard gate; I'm still at the fundamentals stage of quantum computing and PQC.
 
-<p>
- <img src="https://skillicons.dev/icons?i=python,cpp,ts,nextjs,threejs&amp;theme=light" alt="Python, C++, TypeScript, Next.js and Three.js" width="242" />
-</p>
+I keep my notes and planned experiments in a public [quantum learning journal](https://github.com/vijaaaayyyy/quantum-learning).
 
-Python · C++ · TypeScript · Next.js · Three.js (basic)
+[Open Colab notebook](https://colab.research.google.com/drive/12ZAGqIlBMY9W5NB-0oFf-Lh08cRxpU2v?usp=sharing) · [2027 roadmap](https://github.com/vijaaaayyyy/quantum-learning#2027-roadmap) · [Learning log](https://github.com/vijaaaayyyy/quantum-learning/blob/main/learning-log.md)
 
-## Learning in public
+### Stack
 
-- Data structures and algorithms — daily C++ practice.
-- Quantum computing — learning linear algebra, NumPy and Qiskit; recently ran my first single-qubit Hadamard circuit.
-- Post-quantum cryptography — exploring the fundamentals.
+**Languages** — Python, C++, TypeScript
 
-**[Quantum learning journal](https://github.com/vijaaaayyyy/quantum-learning)** · [Live Colab notebook](https://colab.research.google.com/drive/12ZAGqIlBMY9W5NB-0oFf-Lh08cRxpU2v?usp=sharing) · [Learning log](https://github.com/vijaaaayyyy/quantum-learning/blob/main/learning-log.md)
+**Web** — Next.js, Vite, Three.js (basic)
 
-My 2027 roadmap documents planned experiments, not completed quantum projects.
-
----
-
-**Open to software engineering and research internships.**
+**Learning** — NumPy, Qiskit, linear algebra
