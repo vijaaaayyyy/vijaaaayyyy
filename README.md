@@ -22,7 +22,7 @@ I keep my notes and planned experiments in a public [quantum learning journal](h
 
 ### Stack
 
-**Languages** — Python, C++, TypeScript
+**Languages** — Python, C++, TypeScript,HTML ,CSS, JS, C
 
 **Web** — Next.js, Vite, Three.js (basic)
 
