@@ -25,20 +25,43 @@ for color in ["#c7371c", "#175984", "#08705b", "#79518c"]:
     series.append((end.strftime("%b"), color, values))
     end = end.replace(day=1) - datetime.timedelta(days=1)
 
-step = max(5, math.ceil(max(v[-1] for _, _, v in series) / 20) * 5)
-svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="268" viewBox="0 0 760 268" font-family="Arial,sans-serif" fill="#171f32" font-size="13">',
-       '<rect width="760" height="268" rx="6" fill="#f5efe2"/>',
-       '<text x="22" y="30" font-size="18" font-weight="bold">Cumulative contributions</text>',
-       f'<text x="738" y="30" text-anchor="end">Through {today:%d %b %Y}</text>']
+# Count consecutive active calendar days. Allow today to be unfinished.
+recent = [days[today-datetime.timedelta(days=i)] for i in range(365)]
+run = best = 0
+for count in reversed(recent):
+    run = run + 1 if count else 0
+    best = max(run, best)
+active = recent if recent[0] else recent[1:]
+current = next((i for i, n in enumerate(active) if not n), len(active))
+step = max(5, math.ceil(max(v[-1] for _, _, v in series)/20)*5)
+colors = ['#c74125','#176959','#3b68ae','#815494']
+svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Arial,sans-serif" fill="#14332b" font-size="16">',
+       '<rect width="800" height="380" rx="14" fill="#f8f5e9"/>']
+def label(x,y,value,size=16,weight=400,anchor='start'):
+    svg.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{value}</text>')
+label(26,32,'Last 365 days',18,600)
+label(774,32,today.strftime('Through %d %b %Y'),16,400,'end')
+for i,(name,value) in enumerate([('Contributions', sum(recent)),('Current streak',f'{current} days'),('Best streak',f'{best} days')]):
+    x = 26+185*i
+    label(x,80,value,32,700)
+    label(x,106,name)
+bars = recent[:30][::-1]
+for i,n in enumerate(bars):
+    h = max(2, round(42*n/max(1,max(bars))))
+    svg.append(f'<rect x="{566+i*7}" y="{84-h}" width="5" height="{h}" rx="2" fill="#176959"><title>{n} contributions</title></rect>')
+label(666,106,'Last 30 days',16,400,'middle')
+svg.append('<path d="M26 130H774" stroke="#d1d9c9"/>')
+label(26,160,'Contributions by day of month',19,600)
 for i in range(5):
-    y = 227 - i * 36
-    svg.append(f'<path d="M52 {y}H734" stroke="#d9cdba"/><text x="42" y="{y+4}" text-anchor="end">{step*i}</text>')
-for day in [1, 5, 10, 15, 20, 25, 31]:
-    svg.append(f'<text x="{52+22*day}" y="250" text-anchor="middle">{day}</text>')
-for i, (month, color, values) in enumerate(series):
-    x = 52 + 176 * i
-    dash = ["none", "9 4", "3 4", "12 4 2 4"][i]
-    points = " ".join(f"{52+j*22},{227-v*36/step:.1f}" for j,v in enumerate(values))
-    svg.append(f'<g stroke="{color}" stroke-width="3" stroke-dasharray="{dash}" fill="none"><path d="M{x} 57h34"/><polyline points="{points}"/></g>')
-    svg.append(f'<text x="{x+42}" y="62" font-weight="bold">{month} · {values[-1]}</text>')
-pathlib.Path("months.svg").write_text("\n".join(svg + ["</svg>",""]))
+    y=332-30*i
+    svg.append(f'<path d="M52 {y}H765" stroke="#dadfd1"/>')
+    label(42,y+5,i*step,14,400,'end')
+for day in [1,5,10,15,20,25,31]:
+    label(52+day*23,358,day,14,400,'middle')
+for i,(month,_,values) in enumerate(series):
+    x=28+190*i
+    points=' '.join(f'{52+j*23},{332-v*30/step:.1f}' for j,v in enumerate(values))
+    dash=['none','9 4','3 4','12 4 2 4'][i]
+    svg.append(f'<g fill="none" stroke="{colors[i]}" stroke-width="3" stroke-dasharray="{dash}"><path d="M{x} 186h32"/><polyline points="{points}"/></g>')
+    label(x+40,192,f'{month} · {values[-1]}',17,600)
+pathlib.Path('months.svg').write_text('\n'.join(svg+['</svg>','']))
