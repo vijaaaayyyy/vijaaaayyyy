@@ -1,29 +1,26 @@
-<img src="https://raw.githubusercontent.com/vijaaaayyyy/vijaaaayyyy/5a511d641dbba68ad90c5414f8bfce47223d9fe5/profile-header.svg" width="100%" alt="Vijay Peddinti — Software engineering, learning quantum computing." />
+![Hi, I’m Vijay Teja. Software and quantum computing.](vijay-intro.png)
 
-I'm a second-year B.Tech CSE student at **Amity University Bengaluru** (CGPA 8.71). I build interactive web projects, practice DSA in C++ daily, and want to work on software for quantum computing and post-quantum cryptography.
+I’m a second-year computer science student at **Amity University Bengaluru**. I build interactive web apps, practice algorithms in C++ and study quantum computing. I’m looking for software engineering and research internships.
 
-I'm looking for software engineering and research internships.
+[Portfolio](https://vjstory77.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vijay-teja-172688381/) · [Email](mailto:vijay.peddenti434@gmail.com)
 
-[Portfolio](https://vjstory77.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vijay-teja-172688381) · [Email](mailto:vijay.peddenti434@gmail.com)
+### Selected projects
 
-### Projects
+**[WalletX](https://github.com/vijaaaayyyy/walletx)** · Find a payment among similar transactions. The wallet uses classical search, with a separate simulation of Grover’s algorithm. [Try it](https://walletx-5cby.vercel.app/)
 
-**[VJ Story](https://github.com/vijaaaayyyy/vjstory77)** — My personal portfolio presented as an interactive 3D book, with a chat interface. Built using TypeScript, Three.js and Vite, with the book adapted from Qbject's open-source project. [Visit site](https://vjstory77.vercel.app)
+**[VJ Story](https://github.com/vijaaaayyyy/vjstory77)** · My portfolio opens with a timeline and turns into a 3D diary. I adapted [Qbject’s book](https://github.com/Qbject/the-book-of-qbject) using TypeScript and Three.js. [Open the diary](https://vjstory77.vercel.app/readmode/)
 
-**[Turf DRS](https://stack2set.me)** — A decision review tool for local cricket.
+**[Turf DRS](https://stack2set.me)** · A way to review close calls in local cricket.
 
-### Currently learning
+### Learning in public
 
-I'm working through linear algebra, NumPy and Qiskit. My first Qiskit circuit used a Hadamard gate; I'm still at the fundamentals stage of quantum computing and PQC.
+My first Qiskit circuit used a Hadamard gate. I’m documenting the linear algebra behind quantum circuits in my [learning journal](https://github.com/vijaaaayyyy/quantum-learning). I’m also interested in post-quantum cryptography.
 
-I keep my notes and planned experiments in a public [quantum learning journal](https://github.com/vijaaaayyyy/quantum-learning).
+<details>
+<summary>Study notes and tools</summary>
 
 [Open Colab notebook](https://colab.research.google.com/drive/12ZAGqIlBMY9W5NB-0oFf-Lh08cRxpU2v?usp=sharing) · [2027 roadmap](https://github.com/vijaaaayyyy/quantum-learning#2027-roadmap) · [Learning log](https://github.com/vijaaaayyyy/quantum-learning/blob/main/learning-log.md)
 
-### Stack
+I use Python, C++, C, TypeScript, JavaScript, HTML and CSS. My recent projects use Next.js, Vite and Three.js. I’m learning NumPy and Qiskit.
 
-**Languages** — Python, C++, TypeScript,HTML ,CSS, JS, C
-
-**Web** — Next.js, Vite, Three.js (basic)
-
-**Learning** — NumPy, Qiskit, linear algebra
+</details>
