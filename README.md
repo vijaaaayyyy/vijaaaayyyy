@@ -4,7 +4,7 @@
 
 I’m a second-year computer science student at **Amity University Bengaluru**. I build interactive web apps, practice algorithms in C++ and study quantum computing.
 
-I’m looking for software engineering and research internships.
+I’m looking for  Qsoftware engineering and research internships.
 
 [Portfolio](https://vjstory77.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vijay-teja-172688381/) · [Email](mailto:vijay.peddenti434@gmail.com)
 
