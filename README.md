@@ -1,18 +1,27 @@
-![Hi, I’m Vijay Teja. Software and quantum computing.](vijay-intro.png)
+## Hi, I’m Vijay Teja
 
-I’m a second-year computer science student at **Amity University Bengaluru**. I build interactive web apps, practice algorithms in C++ and study quantum computing. I’m looking for software engineering and research internships.
+<img align="right" width="76" src="profile-reader.webp" alt="">
+
+I’m a second-year computer science student at **Amity University Bengaluru**. I build interactive web apps, practice algorithms in C++ and study quantum computing.
+
+I’m looking for software engineering and research internships.
 
 [Portfolio](https://vjstory77.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vijay-teja-172688381/) · [Email](mailto:vijay.peddenti434@gmail.com)
 
-### Selected projects
+## Selected projects
 
-**[WalletX](https://github.com/vijaaaayyyy/walletx)** · Find a payment among similar transactions. The wallet uses classical search, with a separate simulation of Grover’s algorithm. [Try it](https://walletx-5cby.vercel.app/)
+**[WalletX](https://github.com/vijaaaayyyy/walletx)**<br>
+<img src="fork.svg" width="26" height="48" align="left" alt=""> Search payments by date or amount.<br>
+[Try the wallet](https://walletx-5cby.vercel.app/) · Grover’s search demo
 
-**[VJ Story](https://github.com/vijaaaayyyy/vjstory77)** · My portfolio opens with a timeline and turns into a 3D diary. I adapted [Qbject’s book](https://github.com/Qbject/the-book-of-qbject) using TypeScript and Three.js. [Open the diary](https://vjstory77.vercel.app/readmode/)
+**[VJ Story](https://github.com/vijaaaayyyy/vjstory77)**<br>
+<img src="fork.svg" width="26" height="48" align="left" alt=""> A 3D diary in TypeScript and Three.js.<br>
+[Open the diary](https://vjstory77.vercel.app/readmode/) · Based on [Qbject’s book](https://github.com/Qbject/the-book-of-qbject)
 
-**[Turf DRS](https://stack2set.me)** · A way to review close calls in local cricket.
+**[Turf DRS](https://stack2set.me)**<br>
+<img src="turn.svg" width="26" height="24" align="left" alt=""> Review close calls in local cricket.
 
-### Learning in public
+## Learning in public
 
 My first Qiskit circuit used a Hadamard gate. I’m documenting the linear algebra behind quantum circuits in my [learning journal](https://github.com/vijaaaayyyy/quantum-learning). I’m also interested in post-quantum cryptography.
 
@@ -25,10 +34,10 @@ I use Python, C++, C, TypeScript, JavaScript, HTML and CSS. My recent projects u
 
 </details>
 
-### GitHub activity
+## GitHub activity
 
-[![Total contributions, current streak and longest streak](https://github-readme-streak-stats.herokuapp.com/?user=vijaaaayyyy&hide_border=true&background=F5EFE2&stroke=D9CDBA&ring=CF381F&fire=CF381F&currStreakNum=171F32&sideNums=171F32&currStreakLabel=B3311C&sideLabels=171F32&dates=65584A&disable_animations=true&card_width=760&card_height=168)](https://github.com/vijaaaayyyy?tab=overview#year-list-container)
+[<img width="100%" alt="Total contributions, current streak and longest streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vijaaaayyyy&amp;hide_border=true&amp;background=F5EFE2&amp;stroke=D9CDBA&amp;ring=CF381F&amp;fire=CF381F&amp;currStreakNum=171F32&amp;sideNums=171F32&amp;currStreakLabel=B3311C&amp;sideLabels=171F32&amp;dates=65584A&amp;disable_animations=true&amp;card_width=760&amp;card_height=168">](https://github.com/vijaaaayyyy?tab=overview#year-list-container)
 
-[![Daily GitHub contributions over the last 30 days](https://github-readme-activity-graph.vercel.app/graph?username=vijaaaayyyy&bg_color=f5efe2&color=171f32&line=ce391f&point=171f32&area_color=f5b593&area=true&hide_border=true&hide_title=true&height=210&days=30)](https://github.com/vijaaaayyyy?tab=overview#year-list-container)
+[<img width="100%" alt="Daily GitHub contributions over the last 30 days" src="https://github-readme-activity-graph.vercel.app/graph?username=vijaaaayyyy&amp;bg_color=f5efe2&amp;color=171f32&amp;line=ce391f&amp;point=171f32&amp;area_color=f5b593&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;height=210&amp;days=30">](https://github.com/vijaaaayyyy?tab=overview#year-list-container)
 
-![Cumulative contributions by day of month across the last four months](months.svg)
+<img width="100%" alt="Cumulative contributions by day of month across the last four months" src="months.svg">
