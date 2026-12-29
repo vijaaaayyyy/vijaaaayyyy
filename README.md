@@ -24,3 +24,11 @@ My first Qiskit circuit used a Hadamard gate. I’m documenting the linear algeb
 I use Python, C++, C, TypeScript, JavaScript, HTML and CSS. My recent projects use Next.js, Vite and Three.js. I’m learning NumPy and Qiskit.
 
 </details>
+
+### GitHub activity
+
+[![Total contributions, current streak and longest streak](https://github-readme-streak-stats.herokuapp.com/?user=vijaaaayyyy&hide_border=true&background=F5EFE2&stroke=D9CDBA&ring=CF381F&fire=CF381F&currStreakNum=171F32&sideNums=171F32&currStreakLabel=B3311C&sideLabels=171F32&dates=65584A&disable_animations=true&card_width=760&card_height=168)](https://github.com/vijaaaayyyy?tab=overview#year-list-container)
+
+[![Daily GitHub contributions over the last 30 days](https://github-readme-activity-graph.vercel.app/graph?username=vijaaaayyyy&bg_color=f5efe2&color=171f32&line=ce391f&point=171f32&area_color=f5b593&area=true&hide_border=true&hide_title=true&height=210&days=30)](https://github.com/vijaaaayyyy?tab=overview#year-list-container)
+
+![Cumulative contributions by day of month across the last four months](months.svg)
