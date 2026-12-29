@@ -11,15 +11,15 @@ I’m looking for software engineering and research internships.
 ## Selected projects
 
 **[WalletX](https://github.com/vijaaaayyyy/walletx)**<br>
-├─ Search payments by date or amount.<br>
-╰─ [Try the wallet](https://walletx-5cby.vercel.app/) · Grover’s search demo
+<img src="fork.svg" width="26" height="48" align="left" alt=""> Search payments by date or amount.<br>
+[Try the wallet](https://walletx-5cby.vercel.app/) · Grover’s search demo
 
 **[VJ Story](https://github.com/vijaaaayyyy/vjstory77)**<br>
-├─ A 3D diary in TypeScript and Three.js.<br>
-╰─ [Open the diary](https://vjstory77.vercel.app/readmode/) · Based on [Qbject’s book](https://github.com/Qbject/the-book-of-qbject)
+<img src="fork.svg" width="26" height="48" align="left" alt=""> A 3D diary in TypeScript and Three.js.<br>
+[Open the diary](https://vjstory77.vercel.app/readmode/) · Based on [Qbject’s book](https://github.com/Qbject/the-book-of-qbject)
 
 **[Turf DRS](https://stack2set.me)**<br>
-╰─ Review close calls in local cricket.
+<img src="turn.svg" width="26" height="24" align="left" alt=""> Review close calls in local cricket.
 
 ## Learning in public
 
